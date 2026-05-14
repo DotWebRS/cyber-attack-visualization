@@ -1,0 +1,159 @@
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+    background-color: #222222;;
+}
+
+.cont{
+    background: #000000;
+    border: 2px solid #ffffff77;
+    color: #ffffff;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: center;
+    line-height: 20px;
+    font-weight: 100;
+    font-size: 14px;
+    position: relative;
+    transform: translate(-4px, -95px);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    
+}
+
+.cont::after{
+    position: absolute;
+    content: '';
+    width: 26px;
+    height: 26px;
+    background: #000000;
+    top:90%;
+    left: 50%;
+    transform: rotateZ(45deg) translateX(-40%) translateY(30%);
+    z-index: -1;
+}
+
+p{
+    
+    margin-top: 0.3%;
+    margin-bottom: 0.3%;
+}
+
+.flag{
+    width: 50px;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.mainTooltip{
+    opacity: 0;
+}
+
+.fade-in {
+    animation: fade-in 1s forwards;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+.fade {
+    opacity: 0;
+    transition: opacity 0.75s ease-in-out;
+}
+  
+.fade.in {
+    opacity: 1;
+}
+  
+.fade.out {
+    opacity: 0;
+}
+/******** for origin*/
+.cont2{
+    background: #000000;
+    border: 2px solid #ffffff77;
+    color: #ffffff;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: center;
+    line-height: 20px;
+    font-weight: 100;
+    font-size: 14px;
+    position: relative;
+    transform: translate(-4px, -95px);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    
+}
+
+.cont2::after{
+    position: absolute;
+    content: '';
+    width: 26px;
+    height: 26px;
+    background: #000000;
+    top:90%;
+    left: 50%;
+    transform: rotateZ(45deg) translateX(-40%) translateY(30%);
+    z-index: -1;
+}
+
+p{
+    
+    margin-top: 0.3%;
+    margin-bottom: 0.3%;
+}
+
+.flag2{
+    width: 50px;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.mainTooltip2{
+    opacity: 0;
+}
+
+.fade-in2 {
+    animation: fade-in2 1s forwards;
+}
+
+@keyframes fade-in2 {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+.fade2 {
+    opacity: 0;
+    transition: opacity 0.75s ease-in-out;
+}
+  
+.fade2.in2 {
+    opacity: 1;
+}
+  
+.fade2.out2 {
+    opacity: 0;
+}

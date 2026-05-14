@@ -1,0 +1,29 @@
+[
+    { 
+        "order": 1,
+        "nameOfStartCity":"Tokyo",
+        "latOfStartCity":35.6828387,
+        "lonOfStartCity":139.7594549,
+        "nameOfTargetCity":"Paris",
+        "latOfTargetCity":48.8588897,
+        "lonOfTargetCity":2.320041,
+        "targetCountry":"FRANCE",
+        "srcOfFlag":"fr.svg",
+        "ip":"123.456.789.444",
+        "protocols":"HTTP"
+    },
+    { 
+        "order": 10,
+        "nameOfStartCity":"Tokyo",
+        "latOfStartCity":35.6828387,
+        "lonOfStartCity":139.7594549,
+        "nameOfTargetCity":"NYC",
+        "latOfTargetCity":40.730610,
+        "lonOfTargetCity":-73.935242,
+        "targetCountry":"USA",
+        "srcOfFlag":"us.svg",
+        "ip":"123.456.789.444",
+        "protocols":"HTTP"
+    }
+]
+
